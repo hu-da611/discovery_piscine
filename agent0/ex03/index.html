@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>Barcelona's 12‑Game Winning Run Under Flick Marks New Era</p>
+            <br>
+            <p>A 3‑0 victory over Real Sociedad on December 19, 2026 pushed FC Barcelona to a remarkable 12 consecutive wins across all competitions. The milestone underscores the rapid rise in confidence and attacking fluency that Hansi Flick has instilled since taking charge. It also signals a level of consistency that has been elusive for the Catalan giants in recent seasons.</p>
+            <br>
+            <p>The win against Real Sociedad was not just another clean sheet; it was the latest chapter in a sequence that has seen Barcelona dominate opponents with a blend of relentless pressure and efficient finishing. Each match has reinforced the squad’s belief in Flick’s methods, creating a self‑reinforcing cycle of success.</p>
+            <br>
+            <p>For the club, the streak serves as a tangible measure of progress under Flick’s leadership. It reflects a collective commitment to a high‑tempo style that translates into goals, while also providing a psychological edge that can be decisive in tight contests. The continuity of results is beginning to reshape expectations both inside the locker room and among the wider fan base.</p>
+            <br>
+            <p>Beyond the numbers, the run highlights a growing sense of unity within the team. Players appear more willing to execute the game plan, and the coaching staff has cultivated an environment where confidence feeds performance. As the season unfolds, maintaining this momentum will be crucial for Barcelona’s ambitions on domestic and European fronts.</p>
+            <br>
+            <p>As one supporter leaving the stadium put it, “We can feel the momentum building and the belief in this squad is unmistakable.”</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>Barcelona’s Twelve‑Game Winning Streak Marks an Unremarkable Milestone</p>
+            <br>
+            <p>FC Barcelona have added another chapter to their long tradition of winning matches, extending the current run to twelve in a row across all competitions. The most recent entry in this unbroken ledger was recorded on 19 December 2026, when the side defeated Real Sociedad under the guidance of head coach Hansi Flick.</p>
+            <br>
+            <p>The twelve‑match run represents the longest sequence of victories achieved by the club since Flick assumed managerial duties. It is presented as evidence of a newfound consistency that has apparently taken root at the Camp Nou.</p>
+            <br>
+            <p>The 3‑0 victory over Real Sociedad is cited as a clear illustration of the team’s attacking strength and growing confidence under Flick’s leadership. The result, while decisive, is treated as a routine confirmation of the prevailing trend.</p>
+            <br>
+            <p>Observers note that the achievement, while statistically modest, has been elevated to the status of a historic benchmark within the club’s narrative. The tone of reporting suggests that any deviation from this pattern would be considered a significant regression.</p>
+            <br>
+            <p>One unnamed Barcelona supporter remarked, “It’s reassuring to finally see a pattern that doesn’t involve disappointment.”</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
