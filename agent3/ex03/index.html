@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outreach Emails</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">Sales Outreach</p>
+            <h1 class="publication-name">Prospect Emails</h1>
+            <p class="publication-tagline">Data-driven. Personal. Actually sent.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Original emails</h2>
+        <div class="emails-list">
+                    <div class="email-card">
+            <div class="email-number">Client 1</div>
+            <p>Subject: Helping MediCare Solutions centralize patient data before Q3 audit</p>
+            <p>Sophie,</p>
+            <p>I see MediCare Solutions relies on Excel and paper records, which creates a heavy manual workload for your 120‑person team.</p>
+            <p>With the upcoming Q3 audit, a centralized system could ease that pressure.</p>
+            <p>Could we schedule a brief call this week to discuss how you’re currently handling patient data and explore options?</p>
+            <p>Best regards,</p>
+            <p>Sales Representative</p>
+        </div>
+
+        <div class="email-card">
+            <div class="email-number">Client 2</div>
+            <p>Subject: BuildRight Construction – visibility across 12 sites</p>
+            <p>Marcus,</p>
+            <p>I see your team of 340 employees manages 12 active sites using WhatsApp groups and printed schedules.</p>
+            <p>The lack of real‑time visibility and delayed incident reporting you mentioned can be a bottleneck.</p>
+            <p>I’d like to discuss how we could help improve that workflow after your recent evaluation of competitors.</p>
+            <p>Would you have 20 minutes for a brief call this week? Please let me know a convenient time.</p>
+            <p>Best regards,</p>
+            <p>Sales Representative</p>
+        </div>
+
+        <div class="email-card">
+            <div class="email-number">Client 3</div>
+            <p>Subject: Quick question</p>
+            <p>Hello,</p>
+            <p>I would like to learn how your team currently organizes its work.</p>
+            <p>Would you have 15 minutes for a short call this week?</p>
+            <p>Best regards,</p>
+            <p>Sales Representative</p>
+        </div>
+        </div>
+
+        <h2 class="section-title">Updated emails: data may be outdated</h2>
+        <div class="emails-list">
+                    <div class="email-card">
+            <div class="email-number">Client 1</div>
+            <p>Subject: MediCare Solutions data centralization before Q3 audit</p>
+            <p>Sophie,</p>
+            <p>From what I see, MediCare Solutions relies on Excel and paper records, which creates a heavy manual workload for your 120‑person team.</p>
+            <p>Is consolidating patient data into a single system still a priority for you ahead of the Q3 audit?</p>
+            <p>I’d like to discuss how we could support a smoother process for your operations.</p>
+            <p>Would you have 20 minutes for a short call this week? Please let me know what time works.</p>
+            <p>Best regards,</p>
+            <p>Sales Representative</p>
+        </div>
+
+        <div class="email-card">
+            <div class="email-number">Client 2</div>
+            <p>Subject: Improving incident reporting at BuildRight Construction</p>
+            <p>Marcus,</p>
+            <p>From what I understand, your team of about 340 employees across 12 sites currently relies on WhatsApp groups and printed schedules.</p>
+            <p>This setup can make real‑time visibility and incident reporting challenging; is that still a priority for Operations?</p>
+            <p>I’d like to discuss how we could help streamline that process for you.</p>
+            <p>Could we schedule a brief call this week? Please let me know a convenient time.</p>
+            <p>Best regards,</p>
+            <p>Sales Representative</p>
+        </div>
+
+        <div class="email-card">
+            <div class="email-number">Client 3</div>
+            <p>Subject: Quick question</p>
+            <p>Hello,</p>
+            <p>I would like to learn how your team currently organizes its work.</p>
+            <p>Would you have time for a short call this week?</p>
+            <p>Best regards,</p>
+            <p>Sales Representative</p>
+        </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 3x0 &mdash; Feed the Machine &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const list = document.querySelector(".emails-list");
+        if (list && list.children.length === 0) {
+            list.innerHTML = '<p class="empty-state">Run outreach.py to see outreach emails here.</p>';
+        }
+    </script>
+</body>
+</html>
