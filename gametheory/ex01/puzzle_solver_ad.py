@@ -8,8 +8,8 @@ GOAL_STATE = (1, 2, 3,
               4, 5, 6,
               7, 8, 0)
 
-MAX_DEPTH = 20
-MAX_NODES = 150000
+MAX_DEPTH = 50
+MAX_NODES = 1000000
 
 
 def is_solvable(state):
@@ -90,6 +90,25 @@ def get_neighbors(state):
     return neighbors
 
 
+
+def manhattan_distance(state):
+    distance = 0
+
+    for index, value in enumerate(state):
+        if value == 0:
+            continue
+
+        goal_index = GOAL_STATE.index(value)
+
+        current_row, current_col = divmod(index, 3)
+        goal_row, goal_col = divmod(goal_index, 3)
+
+        distance += abs(current_row - goal_row)
+        distance += abs(current_col - goal_col)
+
+    return distance
+
+
 def find_first_solution(initial_state):
     visited_path = {initial_state}
     path = [initial_state]
@@ -106,7 +125,11 @@ def find_first_solution(initial_state):
         if depth >= MAX_DEPTH or explored >= MAX_NODES:
             return None
 
-        for neighbor in get_neighbors(current):
+        neighbors = get_neighbors(current)
+
+        neighbors.sort(key=manhattan_distance)
+
+        for neighbor in neighbors:
             if neighbor not in visited_path:
                 visited_path.add(neighbor)
                 path.append(neighbor)
@@ -122,6 +145,7 @@ def find_first_solution(initial_state):
         return None
 
     return dfs(initial_state, 0)
+
 
 
 def find_shortest_path(initial_state):
@@ -156,6 +180,7 @@ def display_state(state):
         print(*state[i:i + 3])
 
 
+
 def main():
     initial_state = get_initial_state()
 
@@ -171,7 +196,10 @@ def main():
     first_path = find_first_solution(initial_state)
 
     if first_path is not None:
-        print(f"\nSolving in {len(first_path) - 1} moves")
+        first_moves = len(first_path) - 1
+        print(f"\nSolving in {first_moves} moves")
+    else:
+        print("\nFirst solution was not found within search limits.")
 
     shortest_path = find_shortest_path(initial_state)
 
@@ -181,9 +209,8 @@ def main():
 
     shortest_moves = len(shortest_path) - 1
 
-    if first_path is not None:
-        if len(first_path) != len(shortest_path):
-            print(f"Solving in {shortest_moves} moves")
+    if first_path is not None and len(first_path) != len(shortest_path):
+        print(f"Solving in {shortest_moves} moves")
 
     print(f"\nShortest path found: {shortest_moves} moves")
 
