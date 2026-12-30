@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 """Optimize 4 antenna frequencies with a genetic algorithm."""
 
 import argparse
